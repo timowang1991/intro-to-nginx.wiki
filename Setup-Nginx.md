@@ -9,7 +9,7 @@ $ cd /usr/local
 $ mkdir homebrew && curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
 ```
 
-## Install
+## Install nginx
 brew install nginx
 
 <br />
@@ -51,4 +51,9 @@ $ rpm -ivh epel-release-6-8.noarch.rpm
 * verify
 ```
 
+```
+
+## install nginx
+```
+yum install epel-release
 ```

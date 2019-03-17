@@ -14,7 +14,7 @@ brew install nginx
 
 # Linux CentOS
 ## Prerequisites
-* check your OS version
+### check your OS version
 
 ```
 $ cat /etc/*elease
@@ -25,4 +25,23 @@ VERSION="7 (Core)"
 
 remember your version (ver 7.5 in this case)
 
-*
+### [Install epel](https://www.tecmint.com/how-to-enable-epel-repository-for-rhel-centos-6-5/)
+* for CentOS 6 32-64 Bit (do not install this if your version is >= 7)
+```
+## RHEL/CentOS 6 32-Bit ##
+$ wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+$ rpm -ivh epel-release-6-8.noarch.rpm
+```
+
+```
+## RHEL/CentOS 6 64-Bit ##
+$ wget http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+$ rpm -ivh epel-release-6-8.noarch.rpm
+```
+
+* for CentOS 7 64 Bit (do not install this if your version is < 7)
+```
+## RHEL/CentOS 7 64-Bit ##
+# wget http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+# rpm -ivh epel-release-latest-7.noarch.rpm
+```

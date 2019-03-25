@@ -38,7 +38,7 @@ save `nginx.conf` and reload nginx
 $ nginx -s reload
 ```
 
-# Run your program
+### Run your program
 open browser and enter `http://localhost:80/index.html`
 
 # Setup image folder
@@ -73,5 +73,5 @@ save nginx.conf and reload nginx
 $ nginx -s reload
 ```
 
-# Run your program
+### Run your program
 open browser and enter the url `http://localhost:80/images/myimage.png`

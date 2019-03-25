@@ -21,7 +21,7 @@ save `nginx.conf` and reload nginx
 $ nginx -s reload
 ```
 
-# Run the program
+### Run the program
 open browser and enter url `http://localhost:80`
 
 # Setup proxy_pass for tw.news.yahoo.com and tw.tv.yahoo.com
@@ -51,5 +51,5 @@ save `nginx.conf` and reload nginx
 $ nginx -s reload
 ```
 
-# Run the program
+### Run the program
 open browser and enter url `http://localhost:80/news` or `http://localhost:80/tv`

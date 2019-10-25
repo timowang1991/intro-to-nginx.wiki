@@ -39,8 +39,8 @@ http {
             proxy_pass https://tw.news.yahoo.com;
         }
         location /tv {
-            rewrite /tv(.*) /$1 break;
-            proxy_pass https://tw.tv.yahoo.com;
+            rewrite /sports(.*) /$1 break;
+            proxy_pass https://tw.sports.yahoo.com;
         }
     }
 }

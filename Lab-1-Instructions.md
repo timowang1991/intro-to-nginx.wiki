@@ -25,7 +25,7 @@ events {
 
 http {
     server {
-        listen 80;
+        listen 8080;
         location / {
             root /data/www/;
         }
@@ -39,7 +39,7 @@ $ nginx -s reload
 ```
 
 ### Run your program
-open browser and enter `http://localhost:80/index.html`
+open browser and enter `http://localhost:8080/index.html`
 
 # Setup image folder
 
@@ -57,7 +57,7 @@ events {
 
 http {
     server {
-        listen 80;
+        listen 8080;
         location / {
             root /data/www/;
         }
@@ -74,4 +74,4 @@ $ nginx -s reload
 ```
 
 ### Run your program
-open browser and enter the url `http://localhost:80/images/myimage.png`
+open browser and enter the url `http://localhost:8080/images/myimage.png`

@@ -8,7 +8,7 @@ events {
 
 http {
     server {
-        listen 80;
+        listen 8080;
         location / {
             proxy_pass https://tw.yahoo.com;
         }
@@ -22,9 +22,9 @@ $ nginx -s reload
 ```
 
 ### Run the program
-open browser and enter url `http://localhost:80`
+open browser and enter url `http://localhost:8080`
 
-# Setup proxy_pass for tw.news.yahoo.com and tw.tv.yahoo.com
+# Setup proxy_pass for tw.news.yahoo.com and tw.sports.yahoo.com
 open and edit `nginx.conf`
 ```
 events {
@@ -33,12 +33,12 @@ events {
 
 http {
     server {
-        listen 80;
+        listen 8080;
         location /news {
             rewrite /news(.*) /$1 break;
             proxy_pass https://tw.news.yahoo.com;
         }
-        location /tv {
+        location /sports {
             rewrite /sports(.*) /$1 break;
             proxy_pass https://tw.sports.yahoo.com;
         }
@@ -52,4 +52,4 @@ $ nginx -s reload
 ```
 
 ### Run the program
-open browser and enter url `http://localhost:80/news` or `http://localhost:80/tv`
+open browser and enter url `http://localhost:8080/news` or `http://localhost:8080/sports`

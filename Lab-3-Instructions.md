@@ -17,7 +17,7 @@ http {
     }
 
     server {
-        listen 80;
+        listen 8080;
         location / {
             proxy_pass http://mylocalhosts;
         }
@@ -48,7 +48,7 @@ $ PORT=9999 node server.js
 ## Command window 3
 ```
 # try repeating this command faster to observe load balance
-$ curl http://localhost:80  
+$ curl http://localhost:8080
 ```
 or
 
@@ -70,7 +70,7 @@ http {
     }
 
     server {
-        listen 80;
+        listen 8080;
         location / {
             proxy_pass http://mylocalhosts;
         }
